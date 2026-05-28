@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Ração premium</title>
+  <desc id="desc">Ilustração de um pacote de ração para cães.</desc>
+  <rect width="640" height="420" fill="#dff3e8"/>
+  <circle cx="520" cy="84" r="110" fill="#ffd699" opacity=".8"/>
+  <rect x="198" y="72" width="244" height="302" rx="28" fill="#168275"/>
+  <path d="M222 120h196v196H222z" fill="#fff8e8"/>
+  <path d="M266 201c12-39 89-39 108 0 14 29-4 66-54 66s-64-37-54-66z" fill="#1c2523"/>
+  <circle cx="291" cy="178" r="18" fill="#1c2523"/>
+  <circle cx="351" cy="178" r="18" fill="#1c2523"/>
+  <path d="M296 237c16 13 33 13 49 0" fill="none" stroke="#fff8e8" stroke-width="10" stroke-linecap="round"/>
+  <rect x="246" y="302" width="148" height="34" rx="17" fill="#f2b66d"/>
+  <text x="320" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1c2523">15 KG</text>
+</svg>

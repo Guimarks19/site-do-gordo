@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">PetHub</title>
+  <desc id="desc">Ícone do aplicativo PetHub.</desc>
+  <rect width="512" height="512" rx="112" fill="#172522"/>
+  <path d="M106 326c18-68 82-113 150-113s132 45 150 113c12 45-20 86-66 86H172c-46 0-78-41-66-86z" fill="#f7faf6"/>
+  <circle cx="170" cy="176" r="42" fill="#43b398"/>
+  <circle cx="256" cy="138" r="48" fill="#f2b66d"/>
+  <circle cx="342" cy="176" r="42" fill="#316fba"/>
+  <path d="M220 302c23 22 49 22 72 0" fill="none" stroke="#172522" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="216" cy="266" r="14" fill="#172522"/>
+  <circle cx="296" cy="266" r="14" fill="#172522"/>
+</svg>

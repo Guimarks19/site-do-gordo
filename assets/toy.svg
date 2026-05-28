@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Brinquedo mordedor</title>
+  <desc id="desc">Ilustração de um brinquedo mordedor para pet.</desc>
+  <rect width="640" height="420" fill="#fff0df"/>
+  <circle cx="208" cy="210" r="76" fill="#e67d38"/>
+  <circle cx="432" cy="210" r="76" fill="#e67d38"/>
+  <rect x="202" y="154" width="236" height="112" rx="56" fill="#e67d38"/>
+  <circle cx="208" cy="210" r="34" fill="#fff0df"/>
+  <circle cx="432" cy="210" r="34" fill="#fff0df"/>
+  <path d="M266 188h108M266 232h108" stroke="#fff0df" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="506" cy="94" r="52" fill="#168275" opacity=".82"/>
+  <circle cx="120" cy="330" r="42" fill="#316fba" opacity=".7"/>
+</svg>

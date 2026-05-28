@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetHub - Sistema para Petshop</title>
+    <meta name="theme-color" content="#172522" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="PetHub" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/app-icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="phone-stage">
+      <div class="phone-frame" aria-label="Prévia em molde de celular">
+        <div class="phone-notch" aria-hidden="true"></div>
+        <div class="phone-side-button top" aria-hidden="true"></div>
+        <div class="phone-side-button bottom" aria-hidden="true"></div>
+        <div class="app-shell">
+          <div class="mobile-status" aria-hidden="true">
+            <span>19:45</span>
+            <span>4G 100%</span>
+          </div>
+      <aside class="sidebar" aria-label="Navegação principal">
+        <div class="brand">
+          <span class="brand-mark">PH</span>
+          <div>
+            <strong>PetHub</strong>
+            <small>Gestão para duas lojas</small>
+          </div>
+        </div>
+
+        <form class="access-box" id="loginForm">
+          <label for="operator">Operador</label>
+          <input id="operator" name="operator" type="text" value="Marina Atendente" />
+          <label for="password">Senha</label>
+          <input id="password" name="password" type="password" value="123456" />
+          <button type="submit" class="primary-action">
+            <span class="button-icon">+</span>
+            Entrar no painel
+          </button>
+          <button type="button" class="secondary-action" id="installButton">
+            Instalar app
+          </button>
+        </form>
+
+        <nav class="menu">
+          <button class="nav-item active" type="button" data-screen="dashboard">
+            <span class="nav-icon">01</span>
+            Início
+          </button>
+          <button class="nav-item" type="button" data-screen="catalog">
+            <span class="nav-icon">02</span>
+            Estoque
+          </button>
+          <button class="nav-item" type="button" data-screen="schedule">
+            <span class="nav-icon">03</span>
+            Agenda
+          </button>
+          <button class="nav-item" type="button" data-screen="orders">
+            <span class="nav-icon">04</span>
+            Pedidos
+          </button>
+          <button class="nav-item" type="button" data-screen="clients">
+            <span class="nav-icon">05</span>
+            Pets
+          </button>
+        </nav>
+
+        <div class="sidebar-note">
+          <strong>Meta da semana</strong>
+          <span>Reduzir atrasos, perdas de estoque e contatos manuais no WhatsApp.</span>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Visão operacional em tempo real</p>
+            <h1 id="screenTitle">Dashboard principal</h1>
+          </div>
+          <div class="topbar-actions">
+            <div class="store-switch" aria-label="Filtro de loja">
+              <button type="button" class="segment active" data-store-filter="all">Todas</button>
+              <button type="button" class="segment" data-store-filter="loja1">Loja 1</button>
+              <button type="button" class="segment" data-store-filter="loja2">Loja 2</button>
+            </div>
+            <button type="button" class="icon-button" id="notifyButton" aria-label="Ver alertas">
+              <span>!</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="screen active" id="dashboard" data-title="Dashboard principal">
+          <div class="kpi-grid">
+            <article class="kpi-card accent-teal" data-store="all">
+              <span>Faturamento hoje</span>
+              <strong>R$ 8.740</strong>
+              <small>Loja 1: R$ 5.120 / Loja 2: R$ 3.620</small>
+            </article>
+            <article class="kpi-card accent-orange" data-store="all">
+              <span>Entregas pendentes</span>
+              <strong>12</strong>
+              <small>5 em rota, 7 aguardando separação</small>
+            </article>
+            <article class="kpi-card accent-blue" data-store="all">
+              <span>Banhos agendados</span>
+              <strong>18</strong>
+              <small>4 horários livres até 18h</small>
+            </article>
+            <article class="kpi-card accent-red" data-store="all">
+              <span>Alertas de estoque</span>
+              <strong>9</strong>
+              <small>3 vencimentos próximos</small>
+            </article>
+          </div>
+
+          <div class="dashboard-layout">
+            <section class="panel wide">
+              <div class="section-heading">
+                <div>
+                  <p class="eyebrow">Dores mapeadas</p>
+                  <h2>O sistema resolve os gargalos principais</h2>
+                </div>
+              </div>
+              <div class="problem-grid">
+                <article class="problem-card">
+                  <span class="step">1</span>
+                  <h3>Pedidos via WhatsApp</h3>
+                  <p>Catálogo digital com foto, preço e disponibilidade para o pedido entrar direto no sistema.</p>
+                </article>
+                <article class="problem-card">
+                  <span class="step">2</span>
+                  <h3>Delivery ineficiente</h3>
+                  <p>Pedidos agrupados por região, loja de faturamento e rota sugerida para o motoboy.</p>
+                </article>
+                <article class="problem-card">
+                  <span class="step">3</span>
+                  <h3>Estoque sem integração</h3>
+                  <p>Inventário centralizado com Loja 1, Loja 2, estoque mínimo e validade próxima.</p>
+                </article>
+                <article class="problem-card">
+                  <span class="step">4</span>
+                  <h3>Choque de agenda</h3>
+                  <p>Calendário bloqueia horários ocupados e vincula pet, tutor e profissional disponível.</p>
+                </article>
+                <article class="problem-card">
+                  <span class="step">5</span>
+                  <h3>Baixa retenção</h3>
+                  <p>Histórico do cliente e do pet com lembretes de ração, vacina e recompra.</p>
+                </article>
+              </div>
+            </section>
+
+            <section class="panel">
+              <div class="section-heading compact">
+                <div>
+                  <p class="eyebrow">Lojas</p>
+                  <h2>Resumo do dia</h2>
+                </div>
+              </div>
+              <div class="store-list">
+                <article class="store-row" data-store="loja1">
+                  <span class="store-dot teal"></span>
+                  <div>
+                    <strong>Loja 1 - Centro</strong>
+                    <small>R$ 5.120 faturados</small>
+                  </div>
+                  <span>7 entregas</span>
+                </article>
+                <article class="store-row" data-store="loja2">
+                  <span class="store-dot orange"></span>
+                  <div>
+                    <strong>Loja 2 - Aldeota</strong>
+                    <small>R$ 3.620 faturados</small>
+                  </div>
+                  <span>5 entregas</span>
+                </article>
+              </div>
+              <div class="alert-stack">
+                <article class="alert-card warning">
+                  <strong>Ração do Rex pode acabar</strong>
+                  <span>Enviar lembrete para Ana Paula hoje.</span>
+                </article>
+                <article class="alert-card danger">
+                  <strong>Shampoo Antipulgas vence em 12 dias</strong>
+                  <span>Priorizar venda ou transferir para Loja 1.</span>
+                </article>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="screen" id="catalog" data-title="Catálogo de produtos e estoque">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Catálogo digital / e-commerce integrado</p>
+              <h2>Produto, foto, preço e estoque por loja</h2>
+            </div>
+            <div class="search-field">
+              <label for="productSearch">Buscar produto</label>
+              <input id="productSearch" type="search" placeholder="Ex.: ração, shampoo, vacina" />
+            </div>
+          </div>
+
+          <div class="product-grid" id="productGrid" aria-live="polite">
+            <article class="product-card" data-name="Ração Premium Cães Adultos Rex">
+              <img src="assets/pet-food.svg" alt="Ração Premium Cães Adultos" />
+              <div class="product-copy">
+                <span class="tag tag-green">Alta saída</span>
+                <h3>Ração Premium Cães Adultos</h3>
+                <p>Pacote 15kg com alerta de recompra automática para clientes recorrentes.</p>
+              </div>
+              <div class="product-meta">
+                <strong>R$ 189,90</strong>
+                <span>L1: 22 un. / L2: 8 un.</span>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="Shampoo Antipulgas Pelagem Macia">
+              <img src="assets/shampoo.svg" alt="Shampoo Antipulgas" />
+              <div class="product-copy">
+                <span class="tag tag-red">Validade próxima</span>
+                <h3>Shampoo Antipulgas</h3>
+                <p>Frasco 500ml. Sistema sugere promoção antes do vencimento.</p>
+              </div>
+              <div class="product-meta">
+                <strong>R$ 42,90</strong>
+                <span>L1: 4 un. / L2: 19 un.</span>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="Brinquedo Mordedor Resistente">
+              <img src="assets/toy.svg" alt="Brinquedo Mordedor" />
+              <div class="product-copy">
+                <span class="tag tag-blue">Disponível</span>
+                <h3>Brinquedo Mordedor</h3>
+                <p>Produto leve para venda casada nos pedidos de delivery.</p>
+              </div>
+              <div class="product-meta">
+                <strong>R$ 31,50</strong>
+                <span>L1: 15 un. / L2: 11 un.</span>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="Vacina V10 Reforço Anual">
+              <img src="assets/vaccine.svg" alt="Vacina V10" />
+              <div class="product-copy">
+                <span class="tag tag-orange">Estoque mínimo</span>
+                <h3>Vacina V10</h3>
+                <p>Agenda dispara lembrete quando o reforço do pet está perto.</p>
+              </div>
+              <div class="product-meta">
+                <strong>R$ 96,00</strong>
+                <span>L1: 3 un. / L2: 6 un.</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption>Controle rápido de estoque</caption>
+              <thead>
+                <tr>
+                  <th>Produto</th>
+                  <th>Loja 1</th>
+                  <th>Loja 2</th>
+                  <th>Validade</th>
+                  <th>Ação sugerida</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ração Premium Cães Adultos</td>
+                  <td>22</td>
+                  <td>8</td>
+                  <td>10/2026</td>
+                  <td>Repor Loja 2</td>
+                </tr>
+                <tr>
+                  <td>Shampoo Antipulgas</td>
+                  <td>4</td>
+                  <td>19</td>
+                  <td>09/06/2026</td>
+                  <td>Promover antes do vencimento</td>
+                </tr>
+                <tr>
+                  <td>Vacina V10</td>
+                  <td>3</td>
+                  <td>6</td>
+                  <td>08/2026</td>
+                  <td>Comprar 12 unidades</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="screen" id="schedule" data-title="Agenda de banho e tosa">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Agenda digital integrada</p>
+              <h2>Horários livres, ocupados e profissionais disponíveis</h2>
+            </div>
+            <button class="primary-action" type="button" id="scheduleButton">
+              <span class="button-icon">+</span>
+              Agendar serviço
+            </button>
+          </div>
+
+          <div class="schedule-layout">
+            <div class="calendar-grid" aria-label="Agenda semanal">
+              <div class="calendar-head">Horário</div>
+              <div class="calendar-head">Segunda</div>
+              <div class="calendar-head">Terça</div>
+              <div class="calendar-head">Quarta</div>
+              <div class="calendar-head">Quinta</div>
+              <div class="calendar-head">Sexta</div>
+
+              <div class="time-cell">09:00</div>
+              <button class="slot busy" type="button">Mel / banho</button>
+              <button class="slot free" type="button">Livre</button>
+              <button class="slot busy" type="button">Thor / tosa</button>
+              <button class="slot free" type="button">Livre</button>
+              <button class="slot blocked" type="button">Bloqueado</button>
+
+              <div class="time-cell">10:30</div>
+              <button class="slot free" type="button">Livre</button>
+              <button class="slot busy" type="button">Luna / banho</button>
+              <button class="slot free" type="button">Livre</button>
+              <button class="slot busy" type="button">Rex / banho</button>
+              <button class="slot free" type="button">Livre</button>
+
+              <div class="time-cell">14:00</div>
+              <button class="slot busy" type="button">Bob / tosa</button>
+              <button class="slot free" type="button">Livre</button>
+              <button class="slot free" type="button">Livre</button>
+              <button class="slot busy" type="button">Nina / banho</button>
+              <button class="slot free" type="button">Livre</button>
+            </div>
+
+            <aside class="schedule-side">
+              <section class="panel small-panel">
+                <p class="eyebrow">Novo agendamento</p>
+                <label for="petSelect">Pet</label>
+                <select id="petSelect">
+                  <option>Rex - Golden Retriever</option>
+                  <option>Luna - Shih-tzu</option>
+                  <option>Mel - SRD</option>
+                </select>
+                <label for="serviceSelect">Serviço</label>
+                <select id="serviceSelect">
+                  <option>Banho completo</option>
+                  <option>Banho e tosa</option>
+                  <option>Tosa higiênica</option>
+                </select>
+                <label for="proSelect">Profissional</label>
+                <select id="proSelect">
+                  <option>Carla - 3 horários livres</option>
+                  <option>Diego - 1 horário livre</option>
+                  <option>Renata - 2 horários livres</option>
+                </select>
+              </section>
+
+              <section class="panel small-panel">
+                <p class="eyebrow">Capacidade</p>
+                <div class="capacity-row">
+                  <span>Carla</span>
+                  <meter min="0" max="8" value="5"></meter>
+                </div>
+                <div class="capacity-row">
+                  <span>Diego</span>
+                  <meter min="0" max="8" value="7"></meter>
+                </div>
+                <div class="capacity-row">
+                  <span>Renata</span>
+                  <meter min="0" max="8" value="6"></meter>
+                </div>
+              </section>
+            </aside>
+          </div>
+        </section>
+
+        <section class="screen" id="orders" data-title="Pedidos e delivery">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Módulo de gestão de entregas</p>
+              <h2>Pedidos por status, loja e rota</h2>
+            </div>
+          </div>
+
+          <div class="delivery-board">
+            <article class="delivery-card status-waiting">
+              <span class="tag tag-orange">Separando</span>
+              <h3>#1028 - Ana Paula</h3>
+              <p>Ração Premium 15kg + mordedor. Faturado pela Loja 1.</p>
+              <div class="delivery-meta">
+                <span>Região: Centro</span>
+                <button type="button" class="text-button status-action">Enviar para rota</button>
+              </div>
+            </article>
+            <article class="delivery-card status-route">
+              <span class="tag tag-blue">Em rota</span>
+              <h3>#1031 - Marcos Lima</h3>
+              <p>Shampoo Antipulgas e petiscos. Motoboy: Ícaro.</p>
+              <div class="delivery-meta">
+                <span>Região: Aldeota</span>
+                <button type="button" class="text-button status-action">Marcar entregue</button>
+              </div>
+            </article>
+            <article class="delivery-card status-done">
+              <span class="tag tag-green">Entregue</span>
+              <h3>#1024 - Beatriz Costa</h3>
+              <p>Vacina V10 e consulta. Entregue em 28/05/2026.</p>
+              <div class="delivery-meta">
+                <span>Loja 2</span>
+                <button type="button" class="text-button">Ver comprovante</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="route-panel">
+            <div>
+              <p class="eyebrow">Roteirização</p>
+              <h2>Melhor sequência sugerida</h2>
+            </div>
+            <ol class="route-list">
+              <li><strong>Loja 1 - Centro</strong><span>Pedido #1028, 2,1 km</span></li>
+              <li><strong>Aldeota</strong><span>Pedido #1031, 4,4 km</span></li>
+              <li><strong>Meireles</strong><span>Pedido #1034, 1,6 km</span></li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="screen" id="clients" data-title="Cadastro de cliente e pet">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">CRM / fidelidade / histórico do pet</p>
+              <h2>Dados do tutor, compras e lembretes automáticos</h2>
+            </div>
+            <div class="search-field">
+              <label for="clientSearch">Buscar cliente ou pet</label>
+              <input id="clientSearch" type="search" placeholder="Ex.: Ana, Rex, vacina" />
+            </div>
+          </div>
+
+          <div class="client-layout">
+            <aside class="client-list">
+              <button class="client-pill active" type="button">Ana Paula / Rex</button>
+              <button class="client-pill" type="button">Marcos Lima / Luna</button>
+              <button class="client-pill" type="button">Beatriz Costa / Mel</button>
+              <button class="client-pill" type="button">João Pedro / Thor</button>
+            </aside>
+
+            <section class="pet-profile">
+              <div class="pet-header">
+                <div class="pet-avatar">R</div>
+                <div>
+                  <p class="eyebrow">Golden Retriever, 4 anos</p>
+                  <h2>Rex</h2>
+                  <span>Tutora: Ana Paula - WhatsApp autorizado</span>
+                </div>
+              </div>
+
+              <div class="profile-grid">
+                <article class="profile-card">
+                  <span class="tag tag-red">Lembrete hoje</span>
+                  <h3>Ração deve estar acabando</h3>
+                  <p>Última compra de 15kg em 07/05/2026. Enviar mensagem de recompra.</p>
+                </article>
+                <article class="profile-card">
+                  <span class="tag tag-orange">Vacina</span>
+                  <h3>Reforço V10 em 16 dias</h3>
+                  <p>O sistema gera alerta para agendar aplicação com antecedência.</p>
+                </article>
+                <article class="profile-card">
+                  <span class="tag tag-blue">Fidelidade</span>
+                  <h3>8 compras no trimestre</h3>
+                  <p>Cliente elegível para cupom de banho na próxima visita.</p>
+                </article>
+              </div>
+
+              <div class="table-wrap">
+                <table>
+                  <caption>Histórico de compras e serviços</caption>
+                  <thead>
+                    <tr>
+                      <th>Data</th>
+                      <th>Item</th>
+                      <th>Loja</th>
+                      <th>Valor</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>28/05/2026</td>
+                      <td>Banho completo</td>
+                      <td>Loja 1</td>
+                      <td>R$ 75,00</td>
+                    </tr>
+                    <tr>
+                      <td>07/05/2026</td>
+                      <td>Ração Premium 15kg</td>
+                      <td>Loja 1</td>
+                      <td>R$ 189,90</td>
+                    </tr>
+                    <tr>
+                      <td>12/04/2026</td>
+                      <td>Brinquedo mordedor</td>
+                      <td>Loja 2</td>
+                      <td>R$ 31,50</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

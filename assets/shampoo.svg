@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Shampoo antipulgas</title>
+  <desc id="desc">Ilustração de um frasco de shampoo antipulgas.</desc>
+  <rect width="640" height="420" fill="#eaf2ff"/>
+  <rect x="260" y="60" width="118" height="54" rx="16" fill="#316fba"/>
+  <rect x="242" y="104" width="156" height="260" rx="34" fill="#ffffff"/>
+  <rect x="242" y="184" width="156" height="106" fill="#316fba"/>
+  <circle cx="320" cy="238" r="44" fill="#f2b66d"/>
+  <path d="M295 238c18-24 33-24 51 0-17 24-33 24-51 0z" fill="#1c2523"/>
+  <path d="M460 120c52 30 66 101 34 154" fill="none" stroke="#168275" stroke-width="20" stroke-linecap="round"/>
+  <text x="320" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1c2523">500 ML</text>
+</svg>
